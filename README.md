@@ -88,14 +88,5 @@ REACT_CLASS_BASED_NEWSAPP/
 
 ---
 
-## 📸 Screenshots  
-
-👉 (Add screenshots from `News_App_UI_ScreenShot/` here)  
-
-Example:  
-![News App UI](News_App_UI_ScreenShot/your_screenshot.png)  
-
----
-
 ## 📜 License  
 This project is licensed under the **MIT License**.  
